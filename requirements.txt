@@ -1,5 +1,5 @@
 streamlit
 mammoth
 beautifulsoup4
-docxtpl
+docform>=1.1.0
 python-docx
